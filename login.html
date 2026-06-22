@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Login</h1>
+
+    <input type="text" id="username" placeholder="Enter username">
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="loginResult"></p>
+
+</div>
+
+<script>
+function login() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    fetch(`http://127.0.0.1:8000/login?username=${username}&password=${password}`)
+    .then(res => res.json())
+    .then(data => {
+
+        if (data.success) {
+            window.location.href = "index.html";
+        } else {
+            document.getElementById("loginResult").innerText =
+                "Invalid username or password";
+        }
+
+    });
+
+}
+</script>
+
+</body>
+</html>

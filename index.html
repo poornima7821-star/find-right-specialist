@@ -1,0 +1,82 @@
+<!DOCTYPE html> <!--this document uses HTML5 without it browsers may render the page differently-->
+<html>
+<head>
+    <title>Find the right specialist</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <h1>🩺 Find the Right Specialist</h1>
+
+    <p>Upload a skin image:</p>
+    <input type="file" id="skinImage">
+    <p>Image Preview:</p>
+
+<img id="preview"
+     src=""
+     width="300"
+     style="display:none;">
+
+    <br><br>
+
+    <label>Is the condition itchy?</label>
+    <select id="itchy">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <br><br>
+
+    <label>Is the condition painful?</label>
+    <select id="painful">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <br><br>
+    <label>Is there swelling?</label>
+
+<select id="swelling">
+    <option value="yes">Yes</option>
+    <option value="no">No</option>
+</select>
+
+<br><br>
+<label>Is the condition spreading?</label>
+
+<select id="spreading">
+    <option value="yes">Yes</option>
+    <option value="no">No</option>
+</select>
+
+<br><br>
+<label>Is there bleeding?</label>
+
+<select id="bleeding">
+    <option value="yes">Yes</option>
+    <option value="no">No</option>
+</select>
+
+<br><br>
+<label>How long have you had it?</label>
+
+<select id="duration">
+    <option value="days">1-2 days</option>
+    <option value="weeks">A week</option>
+    <option value="months">Not sure</option>
+</select>
+
+<br><br>
+
+    <button id="analyzeBtn">Analyze</button>
+
+    <h2 id="result"></h2>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
